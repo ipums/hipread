@@ -1,5 +1,7 @@
 # hipread (development version)
 
+* Added zlib to `SystemRequirements`.
+
 # hipread 0.2.6
 
 * Replaced call to `Rf_error()` with `Rcpp::stop()` (see issue #10).
