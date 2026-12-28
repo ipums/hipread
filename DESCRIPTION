@@ -20,6 +20,7 @@ Description: Read hierarchical fixed width files like those commonly used by
     many census data providers. Also allows for reading of data in chunks,
     and reading 'gzipped' files without storing the full file in memory.
 License: GPL (>= 2) | file LICENSE
+SystemRequirements: zlib
 Encoding: UTF-8
 Depends: R (>= 3.0.2)
 LinkingTo: 
